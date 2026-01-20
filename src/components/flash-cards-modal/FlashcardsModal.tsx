@@ -20,7 +20,7 @@ export default function FlashcardsModal({
             answer: "",
          },
       ];
-      
+
       updateFlashcards(updatedFlashcards);
    };
 
@@ -34,8 +34,8 @@ export default function FlashcardsModal({
             <button className={`standardBtn`} onClick={closeFlashcardsModal}>
                <FaTimes />
             </button>
-            <h2>Flashcards</h2>
-            <button className={`filledBtn`} onClick={handleAddFlashcardClick}>
+            <h2 className={styles.title}>Flashcards</h2>
+            <button className={`filledBtn ${styles.addBtn}`} onClick={handleAddFlashcardClick}>
                Add Flashcard
             </button>
             <FlashcardTable />
