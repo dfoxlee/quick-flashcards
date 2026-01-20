@@ -16,7 +16,7 @@
    --warning: #f97316; /* Orange - For "Hard" cards or warnings */
    --warning-light: #ffedd5;
 
-   --error: #ef4444; /* Red - For incorrect answers/delete actions */
+   --error: #d70404; /* Red - For incorrect answers/delete actions */
    --error-light: #fee2e2;
 
    --info: #0ea5e9; /* Sky Blue - For tips or tooltips */
@@ -116,6 +116,10 @@ h6 {
 
 /* button styles */
 .standardBtn,
+.infoBtn,
+.successBtn,
+.warningBtn,
+.errorBtn,
 .outlinedBtn,
 .infoOutlinedBtn,
 .successOutlinedBtn,
@@ -135,6 +139,10 @@ h6 {
 }
 
 .standardBtn,
+.infoBtn,
+.successBtn,
+.warningBtn,
+.errorBtn,
 .outlinedBtn,
 .infoOutlinedBtn,
 .successOutlinedBtn,
@@ -144,6 +152,10 @@ h6 {
 }
 
 .standardBtn,
+.infoBtn,
+.successBtn,
+.warningBtn,
+.errorBtn,
 .filledBtn,
 .infoFilledBtn,
 .successFilledBtn,
@@ -154,6 +166,22 @@ h6 {
 
 .standardBtn {
    color: var(--primary);
+}
+
+.infoBtn {
+   color: var(--info);
+}
+
+.successBtn {
+   color: var(--success);
+}
+
+.warningBtn {
+   color: var(--warning);
+}
+
+.errorBtn {
+   color: var(--error);
 }
 
 .outlinedBtn {

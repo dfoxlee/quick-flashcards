@@ -1,6 +1,6 @@
 .container {
    max-width: 800px;
-   margin: 30px auto 0;
+   margin: 30px auto;
 }
 
 .navWrapper {
@@ -16,6 +16,27 @@
    color: var(--text-primary);
 }
 
+.currentFlashcardSelector {
+   font-size: 16px;
+   background: none;
+   border: 1px solid var(--primary);
+   padding: 5px 20px;
+   border-radius: 5px;
+   color: var(--primary);
+   text-align: left;
+}
+
+.categorySelector {
+   font-size: 16px;
+   background: none;
+   border: 1px solid var(--primary);
+   padding: 5px 20px;
+   border-radius: 5px;
+   color: var(--primary);
+   text-align: left;
+   margin-left: 20px;
+}
+
 .clickFlashcardInstructions {
    font-size: 14px;
    color: var(--text-muted);
@@ -24,15 +45,19 @@
 }
 
 .flashcard {
-   width: 95vw;
-   max-width: 800px;
-   height: 60vh;
-   max-height: 500px;
+   display: block;
+   margin: 30px auto 0;
+   min-width: 60vw;
+   max-width: 95vw;
+   max-height: 60vh;
+   min-height: 50vh;
    background-color: var(--bg-card);
-   margin-top: 30px;
    cursor: pointer;
    border-radius: 10px;
    border: 5px solid var(--primary);
+   padding: 20px 30px;
+   overflow-y: auto;
+   overflow-x: hidden;
 }
 
 .noFlashcardsMessage {
@@ -47,7 +72,18 @@
    color: var(--text-muted);
 }
 
-.value {
-   font-size: 32px;
+.questionValue,
+.answerValue {
+   margin-top: 10px;
+   font-weight: 500;
    color: var(--text-primary);
+   white-space: pre-wrap;
+}
+
+.questionValue {
+   font-size: 32px;
+}
+
+.answerValue {
+   font-size: 18px;
 }

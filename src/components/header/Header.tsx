@@ -9,9 +9,12 @@ export default function Header({
       <div className={styles.container}>
          <div className={styles.wrapper}>
             <h1 className={styles.title}>Quick Flashcards</h1>
-            <button className={`filledBtn`} onClick={openFlashcardsModal}>
-               Flashcards
-            </button>
+            <div className={styles.btnsWrapper}>
+               <button className={`filledBtn`} onClick={openFlashcardsModal}>
+                  Flashcards
+               </button>
+               
+            </div>
          </div>
       </div>
    );

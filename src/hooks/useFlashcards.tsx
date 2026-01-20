@@ -21,8 +21,6 @@ export const useFlashcards = () => {
    const {
       flashcards,
       setFlashcards,
-      currentFlashcardIndex,
-      setCurrentFlashcardIndex,
    } = context;
 
    const updateFlashcards = (updatedFlashcards: FlashcardType[]) => {
@@ -30,23 +28,8 @@ export const useFlashcards = () => {
       setFlashcards(updatedFlashcards);
    };
 
-   const incrementFlashcardIndex = () => {
-      setCurrentFlashcardIndex((prevIndex) =>
-         prevIndex < flashcards.length - 1 ? prevIndex + 1 : prevIndex,
-      );
-   };
-
-   const decrementFlashcardIndex = () => {
-      setCurrentFlashcardIndex((prevIndex) =>
-         prevIndex > 0 ? prevIndex - 1 : prevIndex,
-      );
-   };
-
    return {
       flashcards,
       updateFlashcards,
-      currentFlashcardIndex,
-      incrementFlashcardIndex,
-      decrementFlashcardIndex,
    };
 };

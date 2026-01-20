@@ -18,10 +18,10 @@ export default function App() {
 
    return (
       <div>
-         <Header openFlashcardsModal={openFlashcardsModal} />
          {isFlashcardsModalOpen && (
             <FlashcardsModal closeFlashcardsModal={closeFlashcardsModal} />
          )}
+         <Header openFlashcardsModal={openFlashcardsModal} />
          <FlashCard />
       </div>
    );
