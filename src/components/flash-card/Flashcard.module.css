@@ -1,13 +1,20 @@
 .container {
-   max-width: 800px;
-   margin: 30px auto;
+   min-width: 60vw;
+   max-width: 95vw;
+   max-height: 60vh;
+   min-height: 50vh;
+   margin: 100px auto 30px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
 }
 
 .navWrapper {
    display: flex;
-   justify-content: space-around;
+   justify-content: center;
    align-items: center;
    margin: 0 auto;
+   gap: 10px;
 }
 
 .navTitle {
@@ -46,18 +53,16 @@
 
 .flashcard {
    display: block;
-   margin: 30px auto 0;
-   min-width: 60vw;
-   max-width: 95vw;
-   max-height: 60vh;
-   min-height: 50vh;
+   margin: 50px auto 0;
+   flex: 1 0 auto;
    background-color: var(--bg-card);
    cursor: pointer;
-   border-radius: 10px;
+   border-radius: 20px;
    border: 5px solid var(--primary);
    padding: 20px 30px;
    overflow-y: auto;
    overflow-x: hidden;
+   box-shadow: 0 0 10px 0 var(--primary);
 }
 
 .noFlashcardsMessage {

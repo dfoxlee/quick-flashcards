@@ -17,12 +17,12 @@ export default function App() {
    };
 
    return (
-      <div>
+      <>
          {isFlashcardsModalOpen && (
             <FlashcardsModal closeFlashcardsModal={closeFlashcardsModal} />
          )}
          <Header openFlashcardsModal={openFlashcardsModal} />
          <FlashCard />
-      </div>
+      </>
    );
 }
